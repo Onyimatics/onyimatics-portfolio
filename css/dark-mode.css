@@ -15,11 +15,11 @@ body.dark-mode .hero {
     background-image: url('/assets/images/cloudDark.png') !important;
   }
 
-body.dark-mode .fa-moon {
+body.dark-mode #theme-toggle-btn .fa-moon {
     display: none;
 }
 
-body.dark-mode .fa-sun {
+body.dark-mode #theme-toggle-btn .fa-sun {
     display: inline-block;
     color: #f8f9fa;
 }
